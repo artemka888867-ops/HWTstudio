@@ -1,0 +1,6 @@
+{
+  "name": "HWT Studio",
+  "description": "Конструктор тем для смартфонов Huawei (EMUI и HarmonyOS) с нуля: живой предпросмотр, редактор обоев, иконок и цветов, экспорт готового файла .hwt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
